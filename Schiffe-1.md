@@ -37,8 +37,9 @@ Lädt sofort nach
 _______________________________________________________________________________________________________________________________________________________________________________
 
 Die Yggdrasil
+
 die Y. ist ein Unterschtützungsschiff und nur leicht gepanzert und bewaffnet. Dafür ist sie relativ schnell
-Die Sprüche sind selbstironisch und beziehen sich auf Sci-Fi-Klischees.
+Die Sprüche sind selbstironisch.
 Optisch lehnt sich die Yggdrasil an das sc1 science vessel an, wird also etwa rund und schrottig. Design ist nichts für Forscher und so.
 
 Yggdrasil heilt sich passiv
