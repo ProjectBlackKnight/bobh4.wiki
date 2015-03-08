@@ -34,6 +34,12 @@ Nachladen dauert einen Zug, sodass die Walhalla nur alle zwei Züge feuern kann
 Special: 3x Schnellader
 Lädt sofort nach
 
+Gesangsstunde
+die Walhalla regeneriert alle x Runden eine Panzerung
+
+Trifft kein Scheunentor
+Die Walhalla hat eine Chance, dass ein Schuss sie verfehlt
+
 _______________________________________________________________________________________________________________________________________________________________________________
 
 Die Yggdrasil
@@ -51,3 +57,6 @@ Yggdrasil heilt alle anderen Schiffe und fügt sich selbst leichten Schaden zuei
 Nidhöggr
 die Yggdrasil fügt sich selbst und umliegenden feindlichen Schiffen schweren Schaden zu
 "Fragt mich nicht was da passiert ist. Das macht überhaupt keinen Sinn!"
+
+einmalig:...
+die Yggdrasil heilt sich selbst stark oder eine andere Einheit stark
