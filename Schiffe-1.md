@@ -5,12 +5,16 @@ Schild: 150
 Schildregeneration pro Runde: 15
 Normaler Angriff: 75
 
+________________________________________________________
+
 Gegnerische Minions
 
 HP: 120
 Schild: 120
 Schildregeneration pro Runde: 10
 Normaler Angriff: 60
+
+______________________________________________________
 
 Gegnerische Großschiffe
 
@@ -19,6 +23,7 @@ Schilde: 200
 Schildregeneration pro Runde: 40
 Normaler Angriff: 110
 
+____________________________________________________
 
 Die Odin
 
