@@ -5,7 +5,7 @@ Schild: 150
 Schildregeneration pro Runde: 15
 Normaler Angriff: 75
 
-________________________________________________________
+______________________________________________________
 
 Gegnerische Minions
 
@@ -23,7 +23,7 @@ Schilde: 200
 Schildregeneration pro Runde: 40
 Normaler Angriff: 110
 
-____________________________________________________
+______________________________________________________
 
 Die Odin
 
@@ -51,13 +51,10 @@ Sleipnir:
 Die Odin gibt einer beliebigen Einheit auf dem Schlachtfeld +50% ihrer maximalen Bewegungspunkte. Falls die Einheit in diesem Zug schon geschossen hat, kann sie erneut schießen.
 Cooldown: 4 Runden
 
-Hugin und Munin:
-passive Fähigkeit:
-Odin erhöht die Erfahrung die alle Schiffe bekommen um 10%
 
 Ansonsten besitzt die Odin drei leichte Waffen, die im maximalen Abstand zueinander angeordnet sind.
 
-___________________________________________________________________
+______________________________________________________
 
 Schiff Valkyrie
 
@@ -73,21 +70,21 @@ Schild: 700
 Schildregeneration pro Runde: 70
 Normaler Angriff: 150
 
-Normale Fähigkeit: Angriff mit den beiden Vorderwaffen.
+Schnellschuss (passiv)
+Leichter Angriff mit der hinteren Waffe, wenn ein feindliches Schiff an der Valkyrie vorbei fliegt.
+Angriff: 70/80/90/100
 
-Automatische Fähigkeit: Leichter Angriff mit der hinteren Waffe, wenn ein feindliches 
-Schiff im Angriffsradius vorbei fliegt.
-
-Encounterfähigkeit (automatisch): Übersteigt der Schaden den aktuellen Schildwert 
-um dann die Hülle zu beschädigen, wird der eintreffende Schaden um 50% reduziert. 
+Reflexion (passiv)
+Übersteigt der Schaden den aktuellen Schildwert 
+um dann die Hülle zu beschädigen, wird der eintreffende Schaden um einen Wert reduziert. 
 Dieser reduzierte Schaden wird dann auf einen normalen Angriff hinzuaddiert, 
 welcher als Reaktion abgefeuert wird.
-1x pro Kampf nutzbar
 
+Schadensreduktion: 30/40/50/60%
+Cooldown: 10 Runden
 
-Spezialfähigkeit: Wenn ein gewisses Energieniveau erreicht wurde, kann via 
-Dimensionssprung an eine beliebige Stelle gesprungen werden um dann die 
-Schwachstelle des Gegners anzugreifen.
+Dimensionssprung
+Wenn ein gewisses Energieniveau erreicht wurde, kann via Dimensionssprung an eine beliebige Stelle gesprungen werden um dann die Schwachstelle des Gegners anzugreifen.
 
 Angriff: 190
 Cooldown: 3 Runden
@@ -109,7 +106,7 @@ froh.“
 
 Aussage bei Vernichtung: „Das wirst du bis an dein Lebensende be…reu…en.“
 
-___________________________________________________________________________
+______________________________________________________
 
 Die Walhalla/Götterdämmerung
 
@@ -119,26 +116,28 @@ die Götterdämmerung angelehnt sein
 
 Die W. ist schwer gepanzert und überlebt einiges an Feuer. Die Kinetische Waffe macht sie hervorragend gegen einzelne Ziele mit viel 
 Panzerung aber schwach gegen viele kleine Gegner.
-Nachladen dauert einen Zug, sodass die Walhalla nur alle zwei Züge feuern kann
+Nachladen dauert erheblich länger, sodass die Walhalla nur einmal pro Zug feuern kann
 
 HP: 1500
 Schild: 1600
 Schildregeneration pro Runde: 90
-Normaler Angriff: 190
+Normaler Angriff: 450
 
 
-Special: 3x Schnellader
-Lädt sofort nach
+Schnellader
+Lädt sofort nach (ermöglicht einen weiteren Angriff pro Runde)
+Anzahl Ladungen pro Kampf: 2/3/4/5
+Cooldown: 1 Runde
 
-Gesangsstunde
+Gesangsstunde (passiv)
 die Walhalla regeneriert alle x Runden HP
-Regeneration pro Stufe: 5/10/25/50 HP alle 5/4/3/2 Runden
+Regeneration pro Stufe: 10/20/30/40 HP alle 5/5/4/3 Runden
 
 Trifft kein Scheunentor
 Die Walhalla hat eine Chance, dass ein Schuss sie verfehlt
 Chance: 10/20/30/40%
 
-___________________________________________________________________
+______________________________________________________
 
 Schiff Thor
 
@@ -158,23 +157,25 @@ Schild: 1600
 Schildregeneration pro Runde: 90
 Normaler Angriff: 190
 
-
-Normaler Angriff: Kann bis zu 3 Gegner gleichzeitig angreifen.
+Streuschuss
+Kann bis zu 3 Gegner gleichzeitig angreifen.
 
 Angriff: 200
 Ziele: bis zu drei Ziele, davon kann jeder nur einmal angegriffen werden
 Cooldown: 2 Runden
 
-Normaler Angriff 2: Greift ein Ziel 3 Mal an.
+Dreifachschuss
+Greift ein Ziel 3 Mal an.
 
 Angriff: 160
 Ziel: Ziel wird dreimal angegriffen
 Cooldown: 3 Runden
 
-Spezialfähigkeit: Wird das Thor Schiff angegriffen, besteht eine Chance von 40% den 
-Angreifer mittels einer EMP Welle lahmzulegen.
+Blitzschlag
+Wird das Thor Schiff angegriffen, besteht eine Chance den Angreifer mittels einer EMP Welle lahmzulegen.
+Chance: 20/30/40%
 
-___________________________________________________________________________
+______________________________________________________
 
 Die Yggdrasil
 
@@ -185,22 +186,31 @@ Optisch lehnt sich die Yggdrasil an das sc1 science vessel an, wird also etwa ru
 HP: 400
 Schild: 300
 Schildregeneration pro Runde: 60
+HP Regeneration pro Runde: 15
 Normaler Angriff: 90
 
-Yggdrasil heilt sich passiv
 
 Eikþyrnir
 Yggdrasil heilt alle anderen Schiffe und fügt sich selbst leichten Schaden zueinander
 "Klar kann ich Schiffe heilen(sarkastisch). Sind wir hier in nem Fantasy-Spiel?"
+Heilung: 70/80/90/100
+Cooldown: 2 Runden
+Eigenschaden: 40
 
 Nidhöggr
 die Yggdrasil fügt sich selbst und umliegenden feindlichen Schiffen schweren Schaden zu
 "Fragt mich nicht was da passiert ist. Das macht überhaupt keinen Sinn!"
+Angriff: 250
+Radius: 3/4/5 Felder
+Eigenschaden: 100
+Cooldown: 4 Runden
 
-einmalig:...
-die Yggdrasil heilt sich selbst stark oder eine andere Einheit stark
-
-_______________________________________________________________________
+Segen der alten Götter
+Die Yggdrasil heilt sich selbst stark oder eine andere Einheit stark
+Heilung: 300
+Cooldown: 8 Runden
+Nur verwendbar auf eigene Heldeneinheiten
+______________________________________________________
 
 Schiff Loki
 
@@ -219,15 +229,17 @@ Schild: 300
 Schildregeneration pro Runde: 60
 Normaler Angriff: 90
 
-Normaler Angriff: Angriff über größere Distanz (min. doppelte Distanz von anderen 
-Waffen) möglich mit allen vier Waffen.
+Distanzschuss
+Angriff von weiter entfernten Zielen.
+Angriff: 90
+Reichweite: 1 ½ fache Reichweite
 
-Normaler Angriff 2: Überlädt kurzfristig die Waffen und greift ein näheres Ziel mit 
-doppelter Wucht der 4 Waffen an.
+Überknall
+Überlädt kurzfristig die Waffen und greift ein näheres Ziel mit doppelter Wucht der 4 Waffen an.
+Angriff: 180
+Reichweite: ½ Reichweite
 
-Spezialfähigkeit: Kann genutzt werden, wenn die Schilde unten sind. 
-Phasenverschiebung wodurch das Schiff kurzfristig aus dem Raum verschwindet um 
-die Schilde auf Maximum zu regenerieren. Kann nur als einzigstes in dieser Runde 
-verwendet werden. Kann bis zum Beginn des nächsten Zuges nichts machen und 
-kann auch nicht angegriffen werden. Taucht an einer wenig gefährlichen Stelle 
-wieder auf.
+Phasenverschiebung
+Kann genutzt werden, wenn die Schilde unten sind, wodurch das Schiff kurzfristig aus dem Raum verschwindet um die Schilde auf Maximum zu regenerieren. Kann nur als einzigstes in dieser Runde verwendet werden. Kann bis zum Beginn des nächsten Zuges nichts machen und kann auch nicht angegriffen werden. Taucht an einer wenig gefährlichen Stelle wieder auf.
+Voraussetzung: Schilde unter 70, keine andere Fähigkeit und Standardangriff nicht genutzt
+Cooldown: 3 Runden
