@@ -11,9 +11,7 @@ ______________________________________________________
 
 Gegnerische Minions
 
-HP: 120
-Schild: 120
-Schildregeneration pro Runde: 10
+HP: 240
 Normaler Angriff: 60
 
 ______________________________________________________
