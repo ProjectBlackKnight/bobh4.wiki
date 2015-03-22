@@ -1,3 +1,5 @@
+Movement: Schwer: 3 Felder, Leicht: 4, Mittel: 5
+
 Minions
 
 HP: 150
@@ -37,15 +39,18 @@ Normaler Angriff: 150
 Gungnir
 Die Odin wird einen starken single target shot mit wenigen Benutzungen haben
 
-Angriff: 250
-Max. Benutzung: 6
+Angriff: 250/350/450/550
+Cooldown: 3 Runden
 
 Hlidskjalf
 Die Odin erzeugt ein Wurmloch, dass an der Stelle, an der es auftaucht Schaden verursacht. Die Odin kann Fähigkeiten auf Einheiten in und neben dem Wurmloch richten,
 als ob sie neben ihr ständen.
 
-Angriff: 110
-Max. gleichzeitige Anzahl: 1 (wird ein neues gesetzt, wird das alte zerstört)
+Angriff: 50 (Dot), am Start des Zuges des Gegners im 4 Felder Bereich des Wurmlochs
+Duration: 1/2/3/4
+Reichweite: Global
+Angriffsreichweite vom Wurmloch aus: 4 Felder
+Cooldown: 4 Runden
 
 Sleipnir:
 Die Odin gibt einer beliebigen Einheit auf dem Schlachtfeld +50% ihrer maximalen Bewegungspunkte. Falls die Einheit in diesem Zug schon geschossen hat, kann sie erneut schießen.
@@ -72,7 +77,7 @@ Normaler Angriff: 150
 
 Schnellschuss (passiv)
 Leichter Angriff mit der hinteren Waffe, wenn ein feindliches Schiff an der Valkyrie vorbei fliegt.
-Angriff: 70/80/90/100
+Angriff: 50/100/150/200
 
 Reflexion (passiv)
 Übersteigt der Schaden den aktuellen Schildwert 
@@ -80,15 +85,13 @@ um dann die Hülle zu beschädigen, wird der eintreffende Schaden um einen Wert 
 Dieser reduzierte Schaden wird dann auf einen normalen Angriff hinzuaddiert, 
 welcher als Reaktion abgefeuert wird.
 
-Schadensreduktion: 30/40/50/60%
-Cooldown: 10 Runden
+Schadensreduktion: 50%
 
 Dimensionssprung
 Wenn ein gewisses Energieniveau erreicht wurde, kann via Dimensionssprung an eine beliebige Stelle gesprungen werden um dann die Schwachstelle des Gegners anzugreifen.
 
-Angriff: 190
+Angriff: 100/200/300/400
 Cooldown: 3 Runden
-Das erste Mal nach 3 Runden einsetzbar
 
 
 Aussagen vom Schiff beim Anklicken:
@@ -121,21 +124,22 @@ Nachladen dauert erheblich länger, sodass die Walhalla nur einmal pro Zug feuer
 HP: 1500
 Schild: 1600
 Schildregeneration pro Runde: 90
-Normaler Angriff: 450
-
+Normaler Angriff: 50
 
 Schnellader
-Lädt sofort nach (ermöglicht einen weiteren Angriff pro Runde)
-Anzahl Ladungen pro Kampf: 2/3/4/5
-Cooldown: 1 Runde
+Setzt den Cooldown von Bumkanone zurück
+Anzahl Ladungen pro Kampf: 4
 
 Gesangsstunde (passiv)
-die Walhalla regeneriert alle x Runden HP
-Regeneration pro Stufe: 10/20/30/40 HP alle 5/5/4/3 Runden
+die Walhalla regeneriert jede Runde x HP
+Regeneration pro Stufe: 20/40/60/80 HP
 
-Trifft kein Scheunentor
-Die Walhalla hat eine Chance, dass ein Schuss sie verfehlt
-Chance: 10/20/30/40%
+Bumkanone
+
+Sehr starker Angriff mit 2 Runden Cooldown
+
+Angriff: 400/600/800/1000
+Colldown: 2 Runden
 
 ______________________________________________________
 
@@ -155,26 +159,26 @@ gehört oder nicht.
 HP: 1500
 Schild: 1600
 Schildregeneration pro Runde: 90
-Normaler Angriff: 190
+Normaler Angriff: 100
 
 Streuschuss
 Kann bis zu 3 Gegner gleichzeitig angreifen.
 
-Angriff: 200
+Angriff: 100/150/200/250
 Ziele: bis zu drei Ziele, davon kann jeder nur einmal angegriffen werden
 Cooldown: 2 Runden
 
 Dreifachschuss
 Greift ein Ziel 3 Mal an.
 
-Angriff: 160
+Angriff: 300/450/600/750
 Ziel: Ziel wird dreimal angegriffen
 Cooldown: 3 Runden
 
 Blitzschlag
-Wird das Thor Schiff angegriffen, besteht eine Chance den Angreifer mittels einer EMP Welle lahmzulegen.
-Chance: 20/30/40%
-
+Thor legt mittels einer EMP-Welle alle gegnerischen Schiffe lahm.
+Range: 2 Felder Um Thor
+Cooldown: 3 Runden
 ______________________________________________________
 
 Die Yggdrasil
@@ -193,23 +197,23 @@ Normaler Angriff: 90
 Eikþyrnir
 Yggdrasil heilt alle anderen Schiffe und fügt sich selbst leichten Schaden zueinander
 "Klar kann ich Schiffe heilen(sarkastisch). Sind wir hier in nem Fantasy-Spiel?"
-Heilung: 70/80/90/100
+Heilung: 100/200/300/400
 Cooldown: 2 Runden
-Eigenschaden: 40
+Eigenschaden: 10% der max. Hp
 
 Nidhöggr
 die Yggdrasil fügt sich selbst und umliegenden feindlichen Schiffen schweren Schaden zu
 "Fragt mich nicht was da passiert ist. Das macht überhaupt keinen Sinn!"
-Angriff: 250
-Radius: 3/4/5 Felder
-Eigenschaden: 100
+Angriff: 100/150/225/300
+Radius: 3 Felder
+Eigenschaden: 25% der max. HP
 Cooldown: 4 Runden
 
 Segen der alten Götter
-Die Yggdrasil heilt sich selbst stark oder eine andere Einheit stark
-Heilung: 300
+Die Yggdrasil heilt sich selbst stark
+Heilung: max. HP + max. Schilde
 Cooldown: 8 Runden
-Nur verwendbar auf eigene Heldeneinheiten
+Kostet keine Aktion.
 ______________________________________________________
 
 Schiff Loki
@@ -229,17 +233,19 @@ Schild: 300
 Schildregeneration pro Runde: 60
 Normaler Angriff: 90
 
-Distanzschuss
+Distanzschuss (passiv)
 Angriff von weiter entfernten Zielen.
-Angriff: 90
-Reichweite: 1 ½ fache Reichweite
+Angriff: 90/180/270/360
+Reichweite: 6 Felder
 
 Überknall
 Überlädt kurzfristig die Waffen und greift ein näheres Ziel mit doppelter Wucht der 4 Waffen an.
-Angriff: 180
-Reichweite: ½ Reichweite
+Angriff: 300/450/600/750
+Ziele: bis zu 2 Ziele in Reichweite.
+Reichweite: 2 Felder
+Cooldown: 1 Runde
 
-Phasenverschiebung
+Phasenverschiebung (passiv)
 Kann genutzt werden, wenn die Schilde unten sind, wodurch das Schiff kurzfristig aus dem Raum verschwindet um die Schilde auf Maximum zu regenerieren. Kann nur als einzigstes in dieser Runde verwendet werden. Kann bis zum Beginn des nächsten Zuges nichts machen und kann auch nicht angegriffen werden. Taucht an einer wenig gefährlichen Stelle wieder auf.
-Voraussetzung: Schilde unter 70, keine andere Fähigkeit und Standardangriff nicht genutzt
+Voraussetzung: Schilde auf 0
 Cooldown: 3 Runden
